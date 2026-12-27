@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mdsajid01965251223-source.github.io/Shajid-World-4t4/sitemap.xml
