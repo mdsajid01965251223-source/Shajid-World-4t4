@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<title>Shajid World 4t4 — Design F — Minimal dark</title>
+<style>
+:root{--bg:#0b1220;--panel:#121d30;--card:#17253b;--line:#263750;--text:#eef4ff;--muted:#9aabc2;--blue:#60a5fa;--cyan:#22d3ee}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Arial, sans-serif;line-height:1.5}
+header{position:sticky;top:0;z-index:5;background:#0b1220ee;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.wrap{max-width:1100px;margin:auto;padding:16px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-size:21px;font-weight:800;color:var(--blue);text-decoration:none}.brand span{color:white}
+button,.btn{border:0;border-radius:10px;background:var(--blue);color:#07111f;padding:13px 18px;font-weight:800;cursor:pointer;min-height:48px}
+button.secondary,.btn.secondary{background:#24364f;color:var(--text);border:1px solid var(--line)}
+.hero{padding:48px 0 30px;text-align:center}.hero h1{font-size:clamp(30px,7vw,52px);line-height:1.1;margin:0 0 12px}.hero h1 em{font-style:normal;color:var(--blue)}.hero p{color:var(--muted);max-width:620px;margin:0 auto 20px}
+.pill{display:inline-block;border:1px solid #31547d;background:#142943;color:#a9d2ff;border-radius:30px;padding:5px 11px;font-size:12px;margin-bottom:14px}
+.section-title{font-size:23px;margin:24px 0 12px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:17px}
+.card h3{margin:7px 0 4px}.card p,.muted{color:var(--muted);font-size:14px;margin:0}
+.ico{font-size:25px}.tool{margin-top:18px;scroll-margin-top:85px}.tool h2{margin:0 0 14px;font-size:clamp(22px,5vw,30px)}
+input,textarea,select{width:100%;background:#0b1627;border:1px solid var(--line);border-radius:10px;padding:14px;color:var(--text);font:inherit;margin:7px 0 12px;min-height:50px}
+textarea{min-height:90px;resize:vertical}label{font-size:13px;color:#c5d2e3}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}.output{background:#0b1627;border:1px dashed #385271;border-radius:10px;padding:12px;min-height:42px;white-space:pre-wrap;overflow-wrap:anywhere;margin-top:10px}
+.back-btn{margin-bottom:16px;padding:12px 16px;font-size:15px;min-height:46px}
+
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+footer{border-top:1px solid var(--line);margin-top:35px;color:var(--muted);text-align:center;padding:25px 12px;font-size:13px}
+small{color:var(--muted)}.hidden{display:none!important}
+a{color:var(--blue)}.notice{font-size:12px;color:var(--muted);margin-top:8px}
+@media(max-width:520px){.wrap{padding:13px}.hero{padding:35px 0 22px}.nav{align-items:flex-start}.brand{font-size:18px}}
+
+.tool-launcher{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tool-launcher button{min-height:132px;padding:18px 10px;border-radius:20px;font-size:17px;font-weight:800;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(145deg,#1c3150,#142238);border:1px solid #365273;box-shadow:0 8px 18px #0003}
+.tool-launcher button:active{transform:scale(.97);background:#244365}
+@media(max-width:360px){.tool-launcher button{font-size:15px;min-height:112px}}
+
+
+:root{--bg:#0d1117;--panel:#151b23;--card:#171f2a;--line:#303b49;--text:#edf2f7;--muted:#9aa8b7;--blue:#a3e635;--cyan:#67e8f9}
+body{background:#0d1117}
+header{background:#0d1117ee}
+.brand{color:#a3e635}
+.hero{text-align:left;padding:34px 0 24px}
+.hero p{margin-left:0}
+.hero .pill{background:#1c2b17;color:#c7f58a;border-color:#405c2c}
+.tool-launcher{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.tool-launcher button{min-height:116px;padding:14px 8px;border-radius:13px;font-size:16px;font-weight:750;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:#171f2a;border:1px solid #354150;box-shadow:0 5px 14px #0002}
+.tool-launcher button:active{border-color:#a3e635;background:#202b35;transform:scale(.98)}
+button:not(.secondary){background:#a3e635;color:#17210b}
+.card{border-radius:13px;background:#151b23}
+@media(max-width:360px){.tool-launcher button{font-size:14px;min-height:102px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">Shajid World <span>4t4</span></a>
+<div><button class="secondary" id="langBtn" onclick="toggleLang()">বাংলা</button></div>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="pill" id="pill">FREE DIGITAL TOOLS</div>
+<h1 id="heroTitle">One Platform.<br><em>Many Solutions.</em></h1>
+<p id="heroDesc">Simple tools to help creators, students and small businesses get things done.</p>
+<div class="actions" style="justify-content:center"><button onclick="document.getElementById('tools').scrollIntoView({behavior:'smooth'})" id="explore">Explore tools</button><button class="secondary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})" id="aboutBtn">About us</button></div>
+</section>
+
+<h2 class="section-title" id="toolsTitle">Choose a tool</h2>
+<div class="grid tool-launcher">
+<button class="secondary" onclick="goTool('captionTool')" id="c1" aria-label="Open Caption tool">✍️ Caption</button>
+<button class="secondary" onclick="goTool('hashtagTool')" id="c2" aria-label="Open Hashtags tool">#️⃣ Hashtags</button>
+<button class="secondary" onclick="goTool('invoiceTool')" id="c3" aria-label="Open Invoice tool">🧾 Invoice</button>
+<button class="secondary" onclick="goTool('qrTool')" id="c4" aria-label="Open QR Code tool">🔳 QR Code</button>
+<button class="secondary" onclick="goTool('imageTool')" id="c5" aria-label="Open Resize tool">🖼️ Resize</button>
+<button class="secondary" onclick="goTool('wordTool')" id="c6" aria-label="Open Word Count tool">📝 Word Count</button>
+</div>
+
+<h2 class="section-title hidden" id="tools">Try the free tools</h2>
+<div class="tool-grid hidden" id="toolPanels">
+<section class="card tool hidden" id="captionTool">
+<button class="secondary back-btn" onclick="showToolMenu()">← <span class="backText">All tools</span></button>
+<h2 id="captionTitle">✍️ Caption ideas</h2>
+<label id="topicLabel" for="topic">Post topic</label><input id="topic" placeholder="e.g. New product launch">
+<div class="actions"><button onclick="makeCaption()" id="captionBtn">Generate caption</button></div>
+<div class="output" id="captionOut" aria-live="polite"></div>
+</section>
+<section class="card tool hidden" id="hashtagTool">
+<button class="secondary back-btn" onclick="showToolMenu()">← <span class="backText">All tools</span></button>
+<h2 id="hashTitle">#️⃣ Hashtag generator</h2>
+<label id="keywordLabel" for="keyword">Keyword</label><input id="keyword" placeholder="e.g. technology">
+<div class="actions"><button onclick="makeTags()" id="hashBtn">Generate hashtags</button><button class="secondary" onclick="copyText('tagOut')" id="copyTags">Copy</button></div>
+<div class="output" id="tagOut" aria-live="polite"></div>
+</section>
+<section class="card tool hidden" id="invoiceTool">
+<button class="secondary back-btn" onclick="showToolMenu()">← <span class="backText">All tools</span></button>
+<h2 id="invoiceTitle">🧾 Invoice maker</h2>
+<label id="businessLabel" for="business">Business / seller name</label><input id="business" placeholder="Your business name">
+<label id="customerLabel" for="customer">Customer name</label><input id="customer" placeholder="Customer name">
+<label id="itemLabel" for="item">Item or service</label><input id="item" placeholder="Service description">
+<label id="amountLabel" for="amount">Amount</label><input id="amount" type="number" min="0" step="0.01" placeholder="0.00">
+<div class="actions"><button onclick="makeInvoice()" id="invoiceBtn">Create invoice</button><button class="secondary" onclick="window.print()" id="printBtn">Print</button></div>
+<div class="output" id="invoiceOut" aria-live="polite"></div>
+</section>
+<section class="card tool hidden" id="qrTool">
+<button class="secondary back-btn" onclick="showToolMenu()">← <span class="backText">All tools</span></button>
+<h2 id="qrTitle">🔳 QR code generator</h2>
+<label id="qrLabel" for="qrText">Enter a URL or text</label><input id="qrText" placeholder="https://example.com">
+<div class="actions"><button onclick="makeQR()" id="qrBtn">Create QR code</button></div>
+<div class="output" id="qrOut"></div><p class="notice" id="qrNotice">QR image is generated using an external service; do not enter private information.</p>
+</section>
+<section class="card tool hidden" id="imageTool">
+<button class="secondary back-btn" onclick="showToolMenu()">← <span class="backText">All tools</span></button>
+<h2 id="imageTitle">🖼️ Image resizer</h2>
+<label id="fileLabel" for="imageFile">Choose an image</label><input id="imageFile" type="file" accept="image/*">
+<label id="widthLabel" for="imgWidth">New width in pixels</label><input id="imgWidth" type="number" min="1" max="5000" value="800">
+<div class="actions"><button onclick="resizeImage()" id="resizeBtn">Resize image</button></div>
+<div class="output" id="imageOut"></div>
+</section>
+<section class="card tool hidden" id="wordTool">
+<button class="secondary back-btn" onclick="showToolMenu()">← <span class="backText">All tools</span></button>
+<h2 id="wordTitle">📝 Word counter</h2>
+<label id="textLabel" for="countText">Enter or paste text</label><textarea id="countText" placeholder="Start typing..." oninput="countWords()"></textarea>
+<div class="output" id="countOut">Words: 0 | Characters: 0</div>
+</section>
+</div>
+
+<section class="card tool" id="about">
+<h2 id="aboutTitle">About Shajid World 4t4</h2>
+<p class="muted" id="aboutText">Shajid World 4t4 is a growing collection of practical digital tools. We aim to make everyday online tasks simpler and more accessible.</p>
+<p class="notice" id="disclaimer">Some tools use simple templates or third-party services. Always review generated content before using it.</p>
+</section>
+</main>
+<footer>© <span id="year"></span> Shajid World 4t4 · <span id="footerText">Built to make digital tasks easier.</span></footer>
+
+<script>
+let lang='en';
+const words={
+bn:{pill:'বিনামূল্যের ডিজিটাল টুল',heroDesc:'ক্রিয়েটর, শিক্ষার্থী ও ছোট ব্যবসার দৈনন্দিন কাজ সহজ করার টুল।',explore:'টুল দেখুন',aboutBtn:'আমাদের সম্পর্কে',toolsTitle:'আমাদের টুলসমূহ',c1:'✍️ ক্যাপশন',d1:'সোশ্যাল পোস্টের জন্য ক্যাপশন তৈরি করুন।',c2:'#️⃣ হ্যাশট্যাগ',d2:'বিষয় অনুযায়ী হ্যাশট্যাগ সাজেশন।',c3:'🧾 ইনভয়েস',d3:'সহজ ইনভয়েস তৈরি ও প্রিন্ট করুন।',c4:'QR কোড',d4:'লিংক বা লেখা থেকে QR তৈরি করুন।',c5:'🖼️ রিসাইজ',d5:'ব্রাউজারেই ছবির আকার পরিবর্তন করুন।',c6:'শব্দ গণনা',d6:'শব্দ ও অক্ষর গুনুন।',tools:'ফ্রি টুল ব্যবহার করুন',captionTitle:'✍️ ক্যাপশন আইডিয়া',topicLabel:'পোস্টের বিষয়',captionBtn:'ক্যাপশন তৈরি',hashTitle:'#️⃣ হ্যাশট্যাগ জেনারেটর',keywordLabel:'কীওয়ার্ড',hashBtn:'হ্যাশট্যাগ তৈরি',copyTags:'কপি',invoiceTitle:'🧾 ইনভয়েস মেকার',businessLabel:'ব্যবসা / বিক্রেতার নাম',customerLabel:'ক্রেতার নাম',itemLabel:'পণ্য বা সার্ভিস',amountLabel:'টাকার পরিমাণ',invoiceBtn:'ইনভয়েস তৈরি',printBtn:'প্রিন্ট',qrTitle:'🔳 QR কোড জেনারেটর',qrLabel:'লিংক বা লেখা লিখুন',qrBtn:'QR তৈরি',qrNotice:'QR তৈরি করতে বাইরের সার্ভিস ব্যবহৃত হয়; ব্যক্তিগত তথ্য দেবেন না।',imageTitle:'🖼️ ছবি রিসাইজ',fileLabel:'ছবি নির্বাচন করুন',widthLabel:'নতুন প্রস্থ (পিক্সেল)',resizeBtn:'ছবি রিসাইজ',wordTitle:'📝 শব্দ গণনা',textLabel:'লেখা লিখুন বা পেস্ট করুন',aboutTitle:'Shajid World 4t4 সম্পর্কে',aboutText:'Shajid World 4t4 হলো প্রয়োজনীয় ডিজিটাল টুলের একটি সংগ্রহ। দৈনন্দিন অনলাইন কাজ সহজ করাই আমাদের লক্ষ্য।',disclaimer:'কিছু টুল সাধারণ টেমপ্লেট বা তৃতীয় পক্ষের সার্ভিস ব্যবহার করে। ব্যবহার করার আগে তৈরি করা লেখা যাচাই করুন।',footerText:'ডিজিটাল কাজ সহজ করার জন্য তৈরি।'},
+en:{pill:'FREE DIGITAL TOOLS',heroDesc:'Simple tools to help creators, students and small businesses get things done.',explore:'Explore tools',aboutBtn:'About us',toolsTitle:'Explore our tools',c1:'✍️ Caption',d1:'Create a starter caption for your post.',c2:'#️⃣ Hashtags',d2:'Generate topic-based hashtag suggestions.',c3:'🧾 Invoice',d3:'Prepare and print a simple invoice.',c4:'🔳 QR Code',d4:'Create a QR image from a link or text.',c5:'🖼️ Resize',d5:'Resize an image in your browser.',c6:'📝 Word Count',d6:'Count words and characters.',tools:'Try the free tools',captionTitle:'✍️ Caption ideas',topicLabel:'Post topic',captionBtn:'Generate caption',hashTitle:'#️⃣ Hashtag generator',keywordLabel:'Keyword',hashBtn:'Generate hashtags',copyTags:'Copy',invoiceTitle:'🧾 Invoice maker',businessLabel:'Business / seller name',customerLabel:'Customer name',itemLabel:'Item or service',amountLabel:'Amount',invoiceBtn:'Create invoice',printBtn:'Print',qrTitle:'🔳 QR code generator',qrLabel:'Enter a URL or text',qrBtn:'Create QR code',qrNotice:'QR image is generated using an external service; do not enter private information.',imageTitle:'🖼️ Image resizer',fileLabel:'Choose an image',widthLabel:'New width in pixels',resizeBtn:'Resize image',wordTitle:'📝 Word counter',textLabel:'Enter or paste text',aboutTitle:'About Shajid World 4t4',aboutText:'Shajid World 4t4 is a growing collection of practical digital tools. We aim to make everyday online tasks simpler and more accessible.',disclaimer:'Some tools use simple templates or third-party services. Always review generated content before using it.',footerText:'Built to make digital tasks easier.'}
+};
+function goTool(id){
+  document.getElementById('toolsTitle').classList.add('hidden');
+  document.querySelector('.tool-launcher').classList.add('hidden');
+  document.getElementById('toolPanels').classList.remove('hidden');
+  document.querySelectorAll('#toolPanels .tool').forEach(el=>el.classList.add('hidden'));
+  document.getElementById(id).classList.remove('hidden');
+  document.getElementById('tools').textContent = lang==='bn' ? 'নির্বাচিত টুল' : 'Selected tool';
+  document.getElementById('tools').classList.remove('hidden');
+  document.getElementById('tools').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function showToolMenu(){
+  document.getElementById('toolPanels').classList.add('hidden');
+  document.querySelectorAll('#toolPanels .tool').forEach(el=>el.classList.add('hidden'));
+  document.querySelector('.tool-launcher').classList.remove('hidden');
+  document.getElementById('toolsTitle').classList.remove('hidden');
+  document.getElementById('tools').textContent = lang==='bn' ? 'টুল ব্যবহার করুন' : 'Choose a tool';
+  document.getElementById('tools').classList.add('hidden');
+  document.getElementById('toolsTitle').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function toggleLang(){lang=lang==='en'?'bn':'en';document.querySelectorAll('.backText').forEach(el=>el.textContent=lang==='bn'?'সব টুল':'All tools');document.documentElement.lang=lang;document.getElementById('langBtn').textContent=lang==='en'?'বাংলা':'English';for(const [id,val] of Object.entries(words[lang])){const el=document.getElementById(id);if(el)el.textContent=val;}document.getElementById('countOut').textContent=lang==='en'?'Words: 0 | Characters: 0':'শব্দ: ০ | অক্ষর: ০';}
+function makeCaption(){let t=document.getElementById('topic').value.trim();if(!t){alert(lang==='bn'?'আগে পোস্টের বিষয় লিখুন।':'Please enter a post topic.');return;}document.getElementById('captionOut').textContent=lang==='bn'?`✨ ${t} নিয়ে নতুন কিছু শেয়ার করছি!
+আপনার মতামত কমেন্টে জানান।
+#নতুনআপডেট #শিখুন #অনুপ্রেরণা`:`✨ Sharing something new about ${t}!
+What do you think? Share your thoughts in the comments.
+#NewUpdate #Learn #Inspiration`;}
+function makeTags(){let k=document.getElementById('keyword').value.trim().replace(/[^a-zA-Z0-9অ-হড়-য়\s]/g,'').trim();if(!k){alert(lang==='bn'?'একটি কীওয়ার্ড লিখুন।':'Please enter a keyword.');return;}let parts=k.split(/\s+/).filter(Boolean);let base=parts.join('');let tags=[base,base+'Tips',base+'Guide','Explore'+base,'Learn'+base,''+base+'Community'];document.getElementById('tagOut').textContent=tags.map(x=>'#'+x).join(' ');}
+function copyText(id){let s=document.getElementById(id).innerText;if(!s)return;navigator.clipboard?.writeText(s).then(()=>alert(lang==='bn'?'কপি হয়েছে':'Copied')).catch(()=>alert(s));}
+function makeInvoice(){let b=document.getElementById('business').value.trim(),c=document.getElementById('customer').value.trim(),i=document.getElementById('item').value.trim(),a=document.getElementById('amount').value;if(!b||!c||!i||!a||Number(a)<0){alert(lang==='bn'?'সব ঘর সঠিকভাবে পূরণ করুন।':'Please complete all fields with a valid amount.');return;}document.getElementById('invoiceOut').textContent=`SHAJID WORLD 4t4 — INVOICE
+-------------------------
+Seller: ${b}
+Customer: ${c}
+Description: ${i}
+Amount: ${a}
+Date: ${new Date().toLocaleDateString()}
+
+Thank you for your business!`;}
+function makeQR(){let v=document.getElementById('qrText').value.trim();if(!v){alert(lang==='bn'?'লিংক বা লেখা লিখুন।':'Enter a URL or text.');return;}let url='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(v);document.getElementById('qrOut').innerHTML='<img alt="Generated QR code" width="220" height="220" style="max-width:100%;background:white;padding:8px;border-radius:8px" src="'+url+'"><br><a href="'+url+'" target="_blank" rel="noopener">Open QR image</a>';}
+function resizeImage(){let f=document.getElementById('imageFile').files[0],w=parseInt(document.getElementById('imgWidth').value,10);if(!f||!w||w<1||w>5000){alert(lang==='bn'?'ছবি নির্বাচন করুন এবং সঠিক প্রস্থ দিন।':'Choose an image and enter a valid width.');return;}let img=new Image(),reader=new FileReader();reader.onload=e=>{img.onload=()=>{let h=Math.round(img.height*(w/img.width)),c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(img,0,0,w,h);c.toBlob(blob=>{let u=URL.createObjectURL(blob);document.getElementById('imageOut').innerHTML=`<p>${w} × ${h} px</p><a class="btn" href="${u}" download="shajid-world-resized.png">Download resized image</a>`;},'image/png');};img.src=e.target.result;};reader.readAsDataURL(f);}
+function countWords(){let t=document.getElementById('countText').value.trim(),n=t?t.split(/\s+/).length:0,ch=document.getElementById('countText').value.length;document.getElementById('countOut').textContent=lang==='bn'?`শব্দ: ${n} | অক্ষর: ${ch}`:`Words: ${n} | Characters: ${ch}`;}
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
