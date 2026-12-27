@@ -1,16 +1,44 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0d1117">
+<meta name="color-scheme" content="dark">
+
+<title>Free Online Tools for Everyone | Shajid World 4t4</title>
+
+<meta name="description" content="Explore free online digital tools at Shajid World 4t4. Create captions, generate hashtags, make invoices, create QR codes, resize images and count words.">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Shajid World 4t4">
 
 <meta name="google-site-verification" content="VkCHmyofrYI3Cr7YncHAmMJx5zYJ78RCH2bya-0lWr4">
 
-<title>Shajid World 4t4 - Free Online Digital Tools</title>
-<meta name="description" content="Shajid World 4t4 offers free online tools including caption generator, hashtag generator, invoice maker, QR code generator, image resizer and word counter.">
-<meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mdsajid01965251223-source.github.io/Shajid-World-4t4/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Shajid World 4t4">
+<meta property="og:title" content="Shajid World 4t4 - Free Online Digital Tools">
+<meta property="og:description" content="Free online tools for creators, students and everyday users.">
+<meta property="og:url" content="https://mdsajid01965251223-source.github.io/Shajid-World-4t4/">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Shajid World 4t4">
+<meta name="twitter:description" content="Free online digital tools for everyone.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Shajid World 4t4",
+  "url": "https://mdsajid01965251223-source.github.io/Shajid-World-4t4/",
+  "description": "Free online digital tools for creators, students and everyday users.",
+  "inLanguage": ["en", "bn"]
+}
+</script>
 
 <style>
 :root{
@@ -21,134 +49,282 @@
 --text:#edf2f7;
 --muted:#9aa8b7;
 --accent:#a3e635;
+--accent-dark:#17210b;
 }
+
 *{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
 body{
 margin:0;
 background:var(--bg);
 color:var(--text);
 font-family:Arial,sans-serif;
-line-height:1.6
+line-height:1.7;
 }
-header{
-position:sticky;
-top:0;
-z-index:5;
-background:#0d1117ee;
-border-bottom:1px solid var(--line)
-}
-.wrap{max-width:1050px;margin:auto;padding:16px}
-.nav{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:12px
-}
-.brand{
-font-size:21px;
-font-weight:bold;
-color:var(--accent);
-text-decoration:none
-}
+
+button,input,textarea{font:inherit}
+
 button,.btn{
 border:0;
 border-radius:10px;
 background:var(--accent);
-color:#17210b;
+color:var(--accent-dark);
 padding:13px 18px;
 font-weight:bold;
 cursor:pointer;
-min-height:45px
+min-height:46px;
+text-decoration:none;
+display:inline-flex;
+align-items:center;
+justify-content:center;
 }
+
+button:focus-visible,a:focus-visible,
+input:focus-visible,textarea:focus-visible{
+outline:3px solid white;
+outline-offset:3px;
+}
+
+button:hover,.btn:hover{filter:brightness(1.08)}
+
 .secondary{
 background:#24313e!important;
 color:white!important;
-border:1px solid var(--line)
+border:1px solid var(--line);
 }
-.hero{padding:38px 0 25px}
+
+.wrap{
+max-width:1050px;
+margin:auto;
+padding:16px;
+}
+
+header{
+position:sticky;
+top:0;
+z-index:10;
+background:#0d1117f5;
+border-bottom:1px solid var(--line);
+backdrop-filter:blur(10px);
+}
+
+.nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:12px;
+}
+
+.brand{
+font-size:22px;
+font-weight:bold;
+color:var(--accent);
+text-decoration:none;
+}
+
+.hero{padding:45px 0 35px}
+
 .hero h1{
-font-size:clamp(30px,7vw,52px);
-line-height:1.15;
-margin:10px 0
+font-size:clamp(32px,7vw,54px);
+line-height:1.2;
+margin:15px 0;
 }
-.hero h1 em{color:var(--accent);font-style:normal}
-.hero p{color:var(--muted);max-width:620px}
+
+.hero h1 em{
+color:var(--accent);
+font-style:normal;
+}
+
+.hero p{
+color:var(--muted);
+max-width:650px;
+font-size:18px;
+}
+
 .pill{
 display:inline-block;
-padding:5px 12px;
+padding:6px 14px;
 border-radius:25px;
 background:#1c2b17;
 color:#c7f58a;
-font-size:12px
+font-size:13px;
 }
-.section-title{font-size:23px;margin:25px 0 14px}
+
+.actions{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.section-title{
+font-size:27px;
+margin:32px 0 18px;
+}
+
 .grid{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-gap:12px
+gap:14px;
 }
+
 .tool-launcher{
-grid-template-columns:repeat(2,minmax(0,1fr))
+grid-template-columns:repeat(2,minmax(0,1fr));
 }
+
 .tool-launcher button{
 min-height:115px;
-font-size:17px;
+font-size:18px;
 background:var(--card);
 color:var(--text);
 border:1px solid #354150;
-border-radius:14px
+border-radius:15px;
+display:flex;
+flex-direction:column;
+gap:5px;
 }
+
+.tool-launcher button span{
+font-size:13px;
+font-weight:normal;
+color:var(--muted);
+}
+
 .card{
 background:var(--panel);
 border:1px solid var(--line);
-border-radius:14px;
-padding:18px
+border-radius:15px;
+padding:20px;
 }
-.tool{margin-top:15px;scroll-margin-top:90px}
+
+.tool{
+margin-top:18px;
+scroll-margin-top:90px;
+}
+
 .tool h2{font-size:25px}
+
+.tool h3{margin-bottom:5px}
+
+.tool p{color:var(--muted)}
+
 input,textarea{
 width:100%;
 padding:13px;
-margin:8px 0 14px;
+margin:8px 0 15px;
 background:#0d1622;
 color:white;
 border:1px solid var(--line);
 border-radius:9px;
-font:inherit;
-min-height:48px
+min-height:48px;
 }
-textarea{min-height:100px}
-label{font-size:14px;color:#c5d2e3}
-.actions{display:flex;gap:9px;flex-wrap:wrap}
+
+textarea{min-height:110px}
+
+label{
+font-size:14px;
+color:#c5d2e3;
+display:block;
+}
+
 .output{
 background:#0d1622;
 border:1px dashed #40536b;
-padding:13px;
+padding:15px;
 border-radius:10px;
-margin-top:12px;
-overflow-wrap:anywhere
+margin-top:14px;
+overflow-wrap:anywhere;
+white-space:pre-wrap;
+min-height:20px;
 }
+
 .hidden{display:none!important}
-.muted,.notice{color:var(--muted);font-size:13px}
+
+.muted,.notice{
+color:var(--muted);
+font-size:14px;
+}
+
 .back-btn{margin-bottom:14px}
+
+.info-section{
+margin-top:30px;
+}
+
+.info-section h2{
+font-size:25px;
+}
+
+.info-section h3{
+color:var(--accent);
+margin-bottom:5px;
+}
+
+.info-section p{
+color:var(--muted);
+}
+
+.faq-item{
+border-bottom:1px solid var(--line);
+padding:12px 0;
+}
+
+.faq-item h3{font-size:17px}
+
 footer{
 border-top:1px solid var(--line);
-margin-top:35px;
-padding:25px 12px;
+margin-top:45px;
+padding:28px 12px;
 text-align:center;
 color:var(--muted);
-font-size:13px
+font-size:14px;
 }
-footer a{color:var(--accent);text-decoration:none;margin:5px}
+
+footer a{
+color:var(--accent);
+text-decoration:none;
+margin:5px;
+display:inline-block;
+}
+
 a{color:var(--accent)}
+
+#invoiceOut{white-space:pre-wrap}
+
 @media(max-width:520px){
 .wrap{padding:13px}
-.tool-launcher button{font-size:15px;min-height:105px}
+.hero{padding-top:35px}
+.hero p{font-size:16px}
+.tool-launcher button{
+font-size:16px;
+min-height:105px;
+}
+.card{padding:16px}
+}
+
+@media print{
+body *{visibility:hidden!important}
+#invoiceOut,#invoiceOut *{visibility:visible!important}
+#invoiceOut{
+position:absolute;
+left:0;
+top:0;
+width:100%;
+background:white!important;
+color:black!important;
+border:0!important;
+font-size:16px;
+padding:25px;
+}
 }
 </style>
 </head>
 
 <body>
+
+<a href="#main" class="hidden">Skip to content</a>
 
 <header>
 <div class="wrap nav">
@@ -157,303 +333,718 @@ a{color:var(--accent)}
 </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
 
 <section class="hero">
 <div class="pill" id="pill">FREE DIGITAL TOOLS</div>
-<h1 id="heroTitle">One Platform.<br><em>Many Solutions.</em></h1>
-<p id="heroDesc">Simple tools to help creators, students and small businesses get things done.</p>
+
+<h1 id="heroTitle">
+Free Online Tools for Everyone.
+<br><em>Simple Digital Solutions.</em>
+</h1>
+
+<p id="heroDesc">
+Use free and easy online tools to create captions, generate hashtags,
+make invoices, create QR codes, resize images and count words.
+</p>
+
 <div class="actions">
-<button onclick="document.getElementById('toolsTitle').scrollIntoView({behavior:'smooth'})" id="explore">Explore Tools</button>
-<button class="secondary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})" id="aboutBtn">About Us</button>
+<button onclick="document.getElementById('toolsTitle').scrollIntoView({behavior:'smooth'})" id="explore">
+Explore Tools
+</button>
+
+<button class="secondary" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})" id="aboutBtn">
+About Us
+</button>
 </div>
 </section>
 
 <h2 class="section-title" id="toolsTitle">Choose a Tool</h2>
 
 <div class="grid tool-launcher" id="launcher">
-<button onclick="goTool('captionTool')" id="c1">✍️ Caption</button>
-<button onclick="goTool('hashtagTool')" id="c2">#️⃣ Hashtags</button>
-<button onclick="goTool('invoiceTool')" id="c3">🧾 Invoice</button>
-<button onclick="goTool('qrTool')" id="c4">🔳 QR Code</button>
-<button onclick="goTool('imageTool')" id="c5">🖼️ Resize</button>
-<button onclick="goTool('wordTool')" id="c6">📝 Word Count</button>
+
+<button onclick="goTool('captionTool')">
+✍️ Caption
+<span id="d1">Social media captions</span>
+</button>
+
+<button onclick="goTool('hashtagTool')">
+#️⃣ Hashtags
+<span id="d2">Hashtag suggestions</span>
+</button>
+
+<button onclick="goTool('invoiceTool')">
+🧾 Invoice
+<span id="d3">Simple invoice maker</span>
+</button>
+
+<button onclick="goTool('qrTool')">
+🔳 QR Code
+<span id="d4">Create QR codes</span>
+</button>
+
+<button onclick="goTool('imageTool')">
+🖼️ Image Resizer
+<span id="d5">Resize your images</span>
+</button>
+
+<button onclick="goTool('wordTool')">
+📝 Word Counter
+<span id="d6">Count words and characters</span>
+</button>
+
 </div>
+
+<!-- Tool descriptions for visitors and search engines -->
+
+<section class="card info-section" id="toolInfo">
+
+<h2 id="infoTitle">Free Online Digital Tools</h2>
+
+<p id="infoIntro">
+Shajid World 4t4 offers simple online tools that help creators,
+students and everyday users complete common digital tasks.
+Choose a tool above to get started.
+</p>
+
+<h3>Caption Generator</h3>
+<p id="info1">
+Create simple social media captions based on your post topic.
+Use the generated text as a starting point for your own posts.
+</p>
+
+<h3>Hashtag Generator</h3>
+<p id="info2">
+Enter a keyword to generate a set of related hashtag ideas
+for your social media content.
+</p>
+
+<h3>Invoice Maker</h3>
+<p id="info3">
+Create a basic invoice with seller name, customer name,
+service description and amount. You can print the result.
+</p>
+
+<h3>QR Code Generator</h3>
+<p id="info4">
+Create a QR code from a website address or text.
+The QR image is generated using an external service.
+</p>
+
+<h3>Image Resizer</h3>
+<p id="info5">
+Select an image and choose a new width.
+The image is resized in your browser and can be downloaded.
+</p>
+
+<h3>Word Counter</h3>
+<p id="info6">
+Paste or type text to count the number of words and characters.
+</p>
+
+</section>
+
+<!-- Tool panels -->
 
 <div id="toolPanels" class="hidden">
 
 <section class="card tool hidden" id="captionTool">
 <button class="secondary back-btn" onclick="showMenu()">← All Tools</button>
+
 <h2>✍️ Caption Generator</h2>
-<label>Post Topic</label>
+<p>Generate a simple caption for your social media post.</p>
+
+<label for="topic">Post Topic</label>
 <input id="topic" placeholder="Enter your post topic">
+
 <button onclick="makeCaption()">Generate Caption</button>
-<div class="output" id="captionOut"></div>
+
+<div class="output" id="captionOut" aria-live="polite"></div>
 </section>
 
 <section class="card tool hidden" id="hashtagTool">
 <button class="secondary back-btn" onclick="showMenu()">← All Tools</button>
+
 <h2>#️⃣ Hashtag Generator</h2>
-<label>Enter Keyword</label>
+<p>Generate hashtag ideas using your keyword.</p>
+
+<label for="keyword">Enter Keyword</label>
 <input id="keyword" placeholder="Example: Technology">
+
 <div class="actions">
 <button onclick="makeTags()">Generate Hashtags</button>
 <button class="secondary" onclick="copyText('tagOut')">Copy</button>
 </div>
-<div class="output" id="tagOut"></div>
+
+<div class="output" id="tagOut" aria-live="polite"></div>
 </section>
 
 <section class="card tool hidden" id="invoiceTool">
 <button class="secondary back-btn" onclick="showMenu()">← All Tools</button>
+
 <h2>🧾 Invoice Maker</h2>
-<label>Business Name</label>
+<p>Create and print a simple invoice.</p>
+
+<label for="business">Business Name</label>
 <input id="business" placeholder="Business name">
-<label>Customer Name</label>
+
+<label for="customer">Customer Name</label>
 <input id="customer" placeholder="Customer name">
-<label>Item or Service</label>
+
+<label for="item">Item or Service</label>
 <input id="item" placeholder="Description">
-<label>Amount</label>
+
+<label for="amount">Amount</label>
 <input id="amount" type="number" min="0" step="0.01" placeholder="Amount">
+
 <div class="actions">
 <button onclick="makeInvoice()">Create Invoice</button>
-<button class="secondary" onclick="window.print()">Print</button>
+<button class="secondary" onclick="window.print()">Print Invoice</button>
 </div>
-<div class="output" id="invoiceOut"></div>
+
+<div class="output" id="invoiceOut" aria-live="polite"></div>
 </section>
 
 <section class="card tool hidden" id="qrTool">
 <button class="secondary back-btn" onclick="showMenu()">← All Tools</button>
+
 <h2>🔳 QR Code Generator</h2>
-<label>Enter URL or Text</label>
+<p>Create a QR code from text or a website address.</p>
+
+<label for="qrText">Enter URL or Text</label>
 <input id="qrText" placeholder="https://example.com">
+
 <button onclick="makeQR()">Create QR Code</button>
-<div class="output" id="qrOut"></div>
-<p class="notice">QR generation uses an external service. Do not enter passwords or private information.</p>
+
+<div class="output" id="qrOut" aria-live="polite"></div>
+
+<p class="notice">
+QR generation uses an external service. Avoid entering passwords,
+private information or sensitive personal data.
+</p>
 </section>
 
 <section class="card tool hidden" id="imageTool">
 <button class="secondary back-btn" onclick="showMenu()">← All Tools</button>
+
 <h2>🖼️ Image Resizer</h2>
-<label>Choose Image</label>
+<p>Resize an image to your selected width.</p>
+
+<label for="imageFile">Choose Image</label>
 <input id="imageFile" type="file" accept="image/*">
-<label>New Width in Pixels</label>
+
+<label for="imgWidth">New Width in Pixels</label>
 <input id="imgWidth" type="number" min="1" max="5000" value="800">
+
 <button onclick="resizeImage()">Resize Image</button>
-<div class="output" id="imageOut"></div>
+
+<div class="output" id="imageOut" aria-live="polite"></div>
 </section>
 
 <section class="card tool hidden" id="wordTool">
 <button class="secondary back-btn" onclick="showMenu()">← All Tools</button>
+
 <h2>📝 Word Counter</h2>
-<label>Enter or Paste Text</label>
+<p>Count words and characters in your text.</p>
+
+<label for="countText">Enter or Paste Text</label>
 <textarea id="countText" placeholder="Start typing..." oninput="countWords()"></textarea>
-<div class="output" id="countOut">Words: 0 | Characters: 0</div>
+
+<div class="output" id="countOut" aria-live="polite">
+Words: 0 | Characters: 0
+</div>
 </section>
 
 </div>
 
-<section class="card tool" id="about">
+<!-- About section -->
+
+<section class="card info-section" id="about">
+
 <h2 id="aboutTitle">About Shajid World 4t4</h2>
-<p class="muted" id="aboutText">
-Shajid World 4t4 provides simple and useful free online tools for creators, students and everyday users.
+
+<p id="aboutText">
+Shajid World 4t4 is a free online digital tools platform
+created to make everyday tasks easier.
+Our tools are designed for creators, students,
+small businesses and general internet users.
 </p>
+
+<p id="aboutText2">
+You can use our caption generator, hashtag generator,
+invoice maker, QR code generator, image resizer
+and word counter directly from your browser.
+</p>
+
+</section>
+
+<!-- How to use -->
+
+<section class="card info-section" id="howTo">
+
+<h2 id="howTitle">How to Use Our Tools</h2>
+
+<p id="howText">
+1. Choose a tool from the tools section.
+<br>
+2. Enter the required information.
+<br>
+3. Press the relevant action button.
+<br>
+4. Copy, print or download your result when available.
+</p>
+
+</section>
+
+<!-- FAQ -->
+
+<section class="card info-section" id="faq">
+
+<h2 id="faqTitle">Frequently Asked Questions</h2>
+
+<div class="faq-item">
+<h3 id="q1">Are the tools free to use?</h3>
+<p id="a1">Yes. The tools on this website are provided for free.</p>
+</div>
+
+<div class="faq-item">
+<h3 id="q2">Do I need to install an application?</h3>
+<p id="a2">No. You can use the available tools directly in a web browser.</p>
+</div>
+
+<div class="faq-item">
+<h3 id="q3">Can I use the website on a mobile phone?</h3>
+<p id="a3">Yes. The website is designed to work on mobile phones and computers.</p>
+</div>
+
+<div class="faq-item">
+<h3 id="q4">Are my uploaded images stored on the website?</h3>
+<p id="a4">The image resizing tool processes the selected image in your browser. It does not upload the image to this website.</p>
+</div>
+
 </section>
 
 </main>
 
 <footer>
+
 <p>© <span id="year"></span> Shajid World 4t4. All rights reserved.</p>
+
 <p>
+<a href="index.html">Home</a> |
 <a href="about.html">About Us</a> |
 <a href="contact.html">Contact Us</a> |
 <a href="privacy.html">Privacy Policy</a> |
 <a href="terms.html">Terms & Conditions</a>
 </p>
+
 <p>Built to make digital tasks easier.</p>
+
 </footer>
 
 <script>
 let lang='en';
+let currentImageURL=null;
 
 function goTool(id){
+
 document.getElementById('launcher').classList.add('hidden');
 document.getElementById('toolsTitle').classList.add('hidden');
+document.getElementById('toolInfo').classList.add('hidden');
 document.getElementById('about').classList.add('hidden');
+document.getElementById('howTo').classList.add('hidden');
+document.getElementById('faq').classList.add('hidden');
+
 document.getElementById('toolPanels').classList.remove('hidden');
-document.querySelectorAll('#toolPanels .tool').forEach(x=>x.classList.add('hidden'));
+
+document.querySelectorAll('#toolPanels .tool').forEach(x=>{
+x.classList.add('hidden');
+});
+
 document.getElementById(id).classList.remove('hidden');
 document.getElementById(id).scrollIntoView({behavior:'smooth'});
+
 }
 
 function showMenu(){
+
 document.getElementById('toolPanels').classList.add('hidden');
 document.getElementById('launcher').classList.remove('hidden');
 document.getElementById('toolsTitle').classList.remove('hidden');
+document.getElementById('toolInfo').classList.remove('hidden');
 document.getElementById('about').classList.remove('hidden');
+document.getElementById('howTo').classList.remove('hidden');
+document.getElementById('faq').classList.remove('hidden');
+
 document.getElementById('toolsTitle').scrollIntoView({behavior:'smooth'});
+
 }
 
 function makeCaption(){
+
 let t=document.getElementById('topic').value.trim();
-if(!t){alert('Please enter a topic.');return;}
+
+if(!t){
+alert('Please enter a topic.');
+return;
+}
+
 document.getElementById('captionOut').textContent=
 `✨ Sharing something new about ${t}!
+
 What do you think? Share your thoughts below.
+
 #NewUpdate #Learn #Inspiration`;
+
 }
 
 function makeTags(){
+
 let k=document.getElementById('keyword').value.trim();
-if(!k){alert('Please enter a keyword.');return;}
-let base=k.replace(/[^a-zA-Z0-9অ-হড়-য়]/g,'');
-let tags=[base,base+'Tips',base+'Guide','Explore'+base,'Learn'+base,base+'Community'];
-document.getElementById('tagOut').textContent=tags.map(x=>'#'+x).join(' ');
+
+if(!k){
+alert('Please enter a keyword.');
+return;
+}
+
+let base=k.replace(/[^a-zA-Z0-9\u0980-\u09FF]/g,'');
+
+if(!base){
+alert('Please enter a valid keyword.');
+return;
+}
+
+let tags=[
+base,
+base+'Tips',
+base+'Guide',
+'Explore'+base,
+'Learn'+base,
+base+'Community'
+];
+
+document.getElementById('tagOut').textContent=
+tags.map(x=>'#'+x).join(' ');
+
 }
 
 function copyText(id){
-let s=document.getElementById(id).innerText;
-if(!s){alert('Nothing to copy.');return;}
+
+let s=document.getElementById(id).innerText.trim();
+
+if(!s){
+alert('Nothing to copy.');
+return;
+}
+
 if(navigator.clipboard && navigator.clipboard.writeText){
-navigator.clipboard.writeText(s).then(()=>alert('Copied!')).catch(()=>alert(s));
-}else{alert(s);}
+
+navigator.clipboard.writeText(s)
+.then(()=>alert('Copied!'))
+.catch(()=>alert(s));
+
+}else{
+
+alert(s);
+
+}
+
 }
 
 function makeInvoice(){
+
 let b=document.getElementById('business').value.trim();
 let c=document.getElementById('customer').value.trim();
 let i=document.getElementById('item').value.trim();
 let a=document.getElementById('amount').value;
-if(!b||!c||!i||a===''||Number(a)<0){
+
+if(!b||!c||!i||a===''||!Number.isFinite(Number(a))||Number(a)<0){
+
 alert('Please complete all fields correctly.');
 return;
+
 }
+
+let date=new Date().toLocaleDateString();
+
 document.getElementById('invoiceOut').textContent=
 `SHAJID WORLD 4t4 - INVOICE
--------------------------
+
+--------------------------------
+
 Seller: ${b}
+
 Customer: ${c}
+
 Description: ${i}
+
 Amount: ${a}
-Date: ${new Date().toLocaleDateString()}
+
+Date: ${date}
+
+--------------------------------
 
 Thank you for your business!`;
+
 }
 
 function makeQR(){
+
 let v=document.getElementById('qrText').value.trim();
-if(!v){alert('Enter a URL or text.');return;}
-let url='https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(v);
+
+if(!v){
+alert('Enter a URL or text.');
+return;
+}
+
+let url='https://api.qrserver.com/v1/create-qr-code/?size=300x300&data='+encodeURIComponent(v);
+
 let out=document.getElementById('qrOut');
+
 out.replaceChildren();
+
 let img=document.createElement('img');
+
 img.src=url;
 img.alt='Generated QR code';
-img.width=220;
-img.height=220;
+img.width=300;
+img.height=300;
 img.style.maxWidth='100%';
 img.style.background='white';
 img.style.padding='8px';
+
 out.appendChild(img);
+
 let br=document.createElement('br');
 out.appendChild(br);
+
 let link=document.createElement('a');
+
 link.href=url;
 link.target='_blank';
-link.rel='noopener';
+link.rel='noopener noreferrer';
 link.textContent='Open QR Image';
+
 out.appendChild(link);
+
 }
 
 function resizeImage(){
+
 let f=document.getElementById('imageFile').files[0];
 let w=parseInt(document.getElementById('imgWidth').value,10);
+
 if(!f||!w||w<1||w>5000){
+
 alert('Choose an image and enter a valid width.');
 return;
+
 }
+
 if(!f.type.startsWith('image/')){
+
 alert('Please select a valid image.');
 return;
+
 }
+
 let reader=new FileReader();
+
 reader.onload=e=>{
+
 let img=new Image();
+
 img.onload=()=>{
+
 let h=Math.round(img.height*(w/img.width));
+
 let canvas=document.createElement('canvas');
+
 canvas.width=w;
 canvas.height=h;
+
 let ctx=canvas.getContext('2d');
+
+if(!ctx){
+alert('Image processing is not supported.');
+return;
+}
+
 ctx.drawImage(img,0,0,w,h);
+
 canvas.toBlob(blob=>{
-if(!blob){alert('Could not resize image.');return;}
-let url=URL.createObjectURL(blob);
+
+if(!blob){
+alert('Could not resize image.');
+return;
+}
+
+if(currentImageURL){
+URL.revokeObjectURL(currentImageURL);
+}
+
+currentImageURL=URL.createObjectURL(blob);
+
 let out=document.getElementById('imageOut');
+
 out.replaceChildren();
+
 let info=document.createElement('p');
+
 info.textContent=w+' × '+h+' px';
+
+let preview=document.createElement('img');
+
+preview.src=currentImageURL;
+preview.alt='Resized image preview';
+preview.style.maxWidth='100%';
+preview.style.height='auto';
+
+let br=document.createElement('br');
+
 let link=document.createElement('a');
-link.href=url;
+
+link.href=currentImageURL;
 link.download='shajid-world-resized.png';
 link.className='btn';
 link.textContent='Download Resized Image';
-out.append(info,link);
+
+out.append(info,preview,br,link);
+
 },'image/png');
+
 };
+
 img.onerror=()=>alert('Could not open this image.');
+
 img.src=e.target.result;
+
 };
+
 reader.onerror=()=>alert('Could not read this file.');
+
 reader.readAsDataURL(f);
+
 }
 
 function countWords(){
+
 let t=document.getElementById('countText').value;
 let trimmed=t.trim();
+
 let n=trimmed?trimmed.split(/\s+/).length:0;
+
 document.getElementById('countOut').textContent=
 'Words: '+n+' | Characters: '+t.length;
+
 }
 
 function toggleLang(){
+
 lang=lang==='en'?'bn':'en';
-document.getElementById('langBtn').textContent=lang==='en'?'বাংলা':'English';
+
+document.getElementById('langBtn').textContent=
+lang==='en'?'বাংলা':'English';
+
 document.documentElement.lang=lang;
 
+const set=(id,value)=>{
+document.getElementById(id).textContent=value;
+};
+
 if(lang==='bn'){
-document.getElementById('pill').textContent='বিনামূল্যের ডিজিটাল টুল';
-document.getElementById('heroTitle').innerHTML='এক প্ল্যাটফর্ম।<br><em>অনেক সমাধান।</em>';
-document.getElementById('heroDesc').textContent='আপনার দৈনন্দিন ডিজিটাল কাজ সহজ করার জন্য প্রয়োজনীয় টুল।';
-document.getElementById('explore').textContent='টুল দেখুন';
-document.getElementById('aboutBtn').textContent='আমাদের সম্পর্কে';
-document.getElementById('toolsTitle').textContent='আমাদের টুলসমূহ';
-document.getElementById('c1').textContent='✍️ ক্যাপশন';
-document.getElementById('c2').textContent='#️⃣ হ্যাশট্যাগ';
-document.getElementById('c3').textContent='🧾 ইনভয়েস';
-document.getElementById('c4').textContent='🔳 QR কোড';
-document.getElementById('c5').textContent='🖼️ ছবি রিসাইজ';
-document.getElementById('c6').textContent='📝 শব্দ গণনা';
-document.getElementById('aboutTitle').textContent='Shajid World 4t4 সম্পর্কে';
-document.getElementById('aboutText').textContent='Shajid World 4t4 হলো বিনামূল্যের প্রয়োজনীয় ডিজিটাল টুলের একটি প্ল্যাটফর্ম।';
+
+set('pill','বিনামূল্যের ডিজিটাল টুল');
+document.getElementById('heroTitle').innerHTML='সবার জন্য ফ্রি অনলাইন টুল।<br><em>সহজ ডিজিটাল সমাধান।</em>';
+set('heroDesc','ক্যাপশন, হ্যাশট্যাগ, ইনভয়েস, QR কোড, ছবি রিসাইজ এবং শব্দ গণনার টুল ব্যবহার করুন।');
+
+set('explore','টুল দেখুন');
+set('aboutBtn','আমাদের সম্পর্কে');
+set('toolsTitle','আমাদের টুলসমূহ');
+
+set('d1','সোশ্যাল মিডিয়া ক্যাপশন');
+set('d2','হ্যাশট্যাগ তৈরি');
+set('d3','সহজ ইনভয়েস');
+set('d4','QR কোড তৈরি');
+set('d5','ছবি রিসাইজ');
+set('d6','শব্দ ও অক্ষর গণনা');
+
+set('infoTitle','বিনামূল্যের ডিজিটাল টুল');
+set('infoIntro','Shajid World 4t4 দৈনন্দিন ডিজিটাল কাজ সহজ করার জন্য প্রয়োজনীয় অনলাইন টুল প্রদান করে।');
+
+set('info1','সোশ্যাল মিডিয়া পোস্টের জন্য ক্যাপশন তৈরি করুন।');
+set('info2','আপনার দেওয়া কীওয়ার্ড দিয়ে হ্যাশট্যাগ আইডিয়া তৈরি করুন।');
+set('info3','ব্যবসা, ক্রেতা, সেবা ও টাকার পরিমাণ দিয়ে সাধারণ ইনভয়েস তৈরি করুন।');
+set('info4','লিংক বা লেখা দিয়ে QR কোড তৈরি করুন।');
+set('info5','ব্রাউজারে ছবি রিসাইজ করে ডাউনলোড করুন।');
+set('info6','লেখার শব্দ ও অক্ষরের সংখ্যা গণনা করুন।');
+
+set('aboutTitle','Shajid World 4t4 সম্পর্কে');
+set('aboutText','Shajid World 4t4 একটি বিনামূল্যের অনলাইন ডিজিটাল টুল প্ল্যাটফর্ম।');
+set('aboutText2','এখানে ক্যাপশন, হ্যাশট্যাগ, ইনভয়েস, QR কোড, ছবি রিসাইজ এবং শব্দ গণনার সুবিধা রয়েছে।');
+
+set('howTitle','টুল ব্যবহার করার নিয়ম');
+set('howText','১. পছন্দের টুল নির্বাচন করুন।\n২. প্রয়োজনীয় তথ্য লিখুন।\n৩. সংশ্লিষ্ট বাটনে চাপ দিন।\n৪. ফলাফল কপি, প্রিন্ট বা ডাউনলোড করুন।');
+
+set('faqTitle','সাধারণ প্রশ্ন');
+set('q1','টুলগুলো কি বিনামূল্যে ব্যবহার করা যায়?');
+set('a1','হ্যাঁ, এই ওয়েবসাইটের টুলগুলো বিনামূল্যে দেওয়া হয়েছে।');
+set('q2','কোনো অ্যাপ ইনস্টল করতে হবে?');
+set('a2','না, ব্রাউজার থেকেই টুলগুলো ব্যবহার করা যায়।');
+set('q3','মোবাইলে কি ব্যবহার করা যাবে?');
+set('a3','হ্যাঁ, ওয়েবসাইটটি মোবাইল ও কম্পিউটারে ব্যবহার উপযোগী।');
+set('q4','ছবি কি ওয়েবসাইটে আপলোড হয়?');
+set('a4','Image Resizer নির্বাচিত ছবিটি ব্রাউজারেই প্রসেস করে।');
+
 }else{
-document.getElementById('pill').textContent='FREE DIGITAL TOOLS';
-document.getElementById('heroTitle').innerHTML='One Platform.<br><em>Many Solutions.</em>';
-document.getElementById('heroDesc').textContent='Simple tools to help creators, students and small businesses get things done.';
-document.getElementById('explore').textContent='Explore Tools';
-document.getElementById('aboutBtn').textContent='About Us';
-document.getElementById('toolsTitle').textContent='Choose a Tool';
-document.getElementById('c1').textContent='✍️ Caption';
-document.getElementById('c2').textContent='#️⃣ Hashtags';
-document.getElementById('c3').textContent='🧾 Invoice';
-document.getElementById('c4').textContent='🔳 QR Code';
-document.getElementById('c5').textContent='🖼️ Resize';
-document.getElementById('c6').textContent='📝 Word Count';
-document.getElementById('aboutTitle').textContent='About Shajid World 4t4';
-document.getElementById('aboutText').textContent='Shajid World 4t4 provides simple and useful free online tools for creators, students and everyday users.';
+
+set('pill','FREE DIGITAL TOOLS');
+document.getElementById('heroTitle').innerHTML='Free Online Tools for Everyone.<br><em>Simple Digital Solutions.</em>';
+set('heroDesc','Use free and easy online tools to create captions, generate hashtags, make invoices, create QR codes, resize images and count words.');
+
+set('explore','Explore Tools');
+set('aboutBtn','About Us');
+set('toolsTitle','Choose a Tool');
+
+set('d1','Social media captions');
+set('d2','Hashtag suggestions');
+set('d3','Simple invoice maker');
+set('d4','Create QR codes');
+set('d5','Resize your images');
+set('d6','Count words and characters');
+
+set('infoTitle','Free Online Digital Tools');
+set('infoIntro','Shajid World 4t4 offers simple online tools that help creators, students and everyday users complete common digital tasks.');
+
+set('info1','Create simple social media captions based on your post topic.');
+set('info2','Enter a keyword to generate related hashtag ideas.');
+set('info3','Create a basic invoice with seller, customer, service and amount details.');
+set('info4','Create a QR code from a website address or text.');
+set('info5','Select an image and resize it in your browser.');
+set('info6','Paste or type text to count words and characters.');
+
+set('aboutTitle','About Shajid World 4t4');
+set('aboutText','Shajid World 4t4 is a free online digital tools platform created to make everyday tasks easier.');
+set('aboutText2','Use our caption generator, hashtag generator, invoice maker, QR code generator, image resizer and word counter.');
+
+set('howTitle','How to Use Our Tools');
+set('howText','1. Choose a tool from the tools section.\n2. Enter the required information.\n3. Press the relevant action button.\n4. Copy, print or download your result when available.');
+
+set('faqTitle','Frequently Asked Questions');
+set('q1','Are the tools free to use?');
+set('a1','Yes. The tools on this website are provided for free.');
+set('q2','Do I need to install an application?');
+set('a2','No. You can use the available tools directly in a web browser.');
+set('q3','Can I use the website on a mobile phone?');
+set('a3','Yes. The website is designed to work on mobile phones and computers.');
+set('q4','Are my uploaded images stored on the website?');
+set('a4','The image resizing tool processes the selected image in your browser.');
 }
+
 }
 
 document.getElementById('year').textContent=new Date().getFullYear();
+
 </script>
 
 </body>
