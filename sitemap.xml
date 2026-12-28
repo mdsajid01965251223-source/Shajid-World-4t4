@@ -1,7 +1,29 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/</loc></url>
-  <url><loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/about.html</loc></url>
-  <url><loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/contact.html</loc></url>
-  <url><loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/privacy.html</loc></url>
-  <url><loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/terms.html</loc></url>
+
+  <url>
+    <loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/</loc>
+  </url>
+
+  <url>
+    <loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/about.html</loc>
+  </url>
+
+  <url>
+    <loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/contact.html</loc>
+  </url>
+
+  <url>
+    <loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/privacy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/terms.html</loc>
+  </url>
+
+  <url>
+    <loc>https://mdsajid01965251223-source.github.io/Shajid-World-4t4/qr-code-guide.html</loc>
+  </url>
+
 </urlset>
